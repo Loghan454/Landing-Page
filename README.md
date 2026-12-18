@@ -42,6 +42,41 @@ Esta landing page é a nossa porta de entrada: apresenta o estúdio, mostra o jo
 | [GSAP](https://gsap.com) | Animações |
 | Cloudflare Pages | Hospedagem |
 
+## Como começar
+
+Requisitos: Node.js `>=22.23.4` e npm.
+
+```sh
+npm install
+npm run dev
+```
+
+Para gerar a versão estática:
+
+```sh
+npm run build
+```
+
+O build estático é gerado em `dist/`, pronto para deploy no Cloudflare Pages.
+
+## Estrutura do projeto
+
+```text
+public/
+├── icons/                 # Ícones servidos sem processamento
+└── images/                # Imagens e demais assets estáticos
+src/
+├── components/
+│   ├── layout/             # Peças estruturais compartilhadas
+│   ├── sections/           # Seções das páginas
+│   └── ui/                 # Elementos reutilizáveis de interface
+├── data/                   # Conteúdo separado da apresentação
+├── layouts/                # Estruturas base das páginas
+├── pages/                  # Rotas do Astro
+├── scripts/                # Interações e animações TypeScript
+└── styles/                 # Tokens e estilos globais
+```
+
 ## Identidade visual
 
 <table>
